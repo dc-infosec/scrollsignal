@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+*.py[cod]
+*.zarr/
+*.np[yz]
+*.pth
+*.safetensors
+*.zip
+assets/
+ct-cache/
+references/
+experiments/
+.DS_Store

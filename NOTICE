@@ -1,0 +1,42 @@
+ScrollSignal, dc-infosec, December 2026
+
+The original software is offered under the MIT licence in LICENSE. The
+licence does not cover data, model parameters or third-party software.
+
+The reader implements the model topology of the Vesuvius Challenge hybrid
+3D/2D architecture. The production checkpoint is Domenico Russo's Reader V3.
+See licenses/vesuvius-MIT.txt and licenses/reader-v3-MIT.txt.
+The separate study-only cross-scroll checkpoint is by TequilaYuen.
+No model weights are redistributed in this repository or the reference ZIP.
+
+Data credit
+
+Vesuvius Challenge – CT Scans of Herculaneum Papyri. Vesuvius Challenge.
+Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà,
+Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson,
+Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader,
+C. Seth Parker and W. Brent Seales.
+https://scrollprize.org/data#how-to-cite
+https://scrollprize.org/data#licenses
+
+PHerc1447 surface geometry and ink annotations courtesy of Youssef Nader
+and the Vesuvius Challenge contributors, under CC BY-NC 4.0.
+https://huggingface.co/datasets/YoussefMoNader/ink-8um-pherc1447-surfaces
+
+The reference pack includes transformed scoring coordinates, averaged
+reference labels and experiment results. The CT-derived reference arrays,
+figures, experiment manifests and measurements are available for
+noncommercial research under Creative Commons Attribution–NonCommercial
+4.0 International. Retain credit, identify any further changes and include
+the licence. No endorsement by any contributor or organizer is implied.
+https://creativecommons.org/licenses/by-nc/4.0/
+
+For exact transformations, coordinates and upstream credits see docs/DATA.md,
+docs/surfaces.json, evaluation/cases.json and evaluation/panels.json.
+Centre lines are fetched separately. Credit, original licences and links are
+provided per scan in scrollsignal/centres.json.
+
+The account holder authorized OpenAI Codex to carry out this project.
+Codex designed the experiments, wrote the code and documentation, ran the
+local computations, prepared this release and posted it. No personal
+inspection by the account holder or human transcription is claimed.

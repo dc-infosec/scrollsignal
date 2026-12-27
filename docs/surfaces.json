@@ -1,0 +1,80 @@
+{
+  "w041": {
+    "sample": "PHerc0139",
+    "id": "20260108000000-w041_2026010816",
+    "label": "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/",
+    "volume": "20250728140407",
+    "source_mesh": "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/",
+    "old": "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/"
+  },
+  "w044": {
+    "sample": "PHerc0139",
+    "id": "20260115000000-w044_2026011522",
+    "label": "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/",
+    "volume": "20250728140407",
+    "source_mesh": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/",
+    "old": "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/"
+  },
+  "2": {
+    "sample": "PHerc0841",
+    "id": "20260221022814-auto_grown_20260220174252405",
+    "label": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/ink-labels/2.403um-volume-20260319124803/20260918/",
+    "volume": "20260319124803",
+    "source_mesh": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/mesh/20260221022814-on-20260319124803-2.403um.tifxyz/",
+    "old": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803.zarr/",
+    "native_mesh": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/mesh/20260221022814-on-20250821151531-9.366um.tifxyz/",
+    "native_render": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/"
+  },
+  "3": {
+    "sample": "PHerc0841",
+    "id": "20260220213127-w00",
+    "label": "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/",
+    "volume": "20260319124803",
+    "source_mesh": "PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20260319124803-2.403um.tifxyz/",
+    "old": "PHerc0841/segments/20260220213127-w00/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803.zarr/",
+    "native_mesh": "PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz/",
+    "native_render": "PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/"
+  },
+  "4": {
+    "sample": "PHerc0841",
+    "id": "20260220214732-auto_grown_20260220144552896",
+    "label": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/ink-labels/2.403um-volume-20260319124803/20260918/",
+    "volume": "20260319124803",
+    "source_mesh": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/mesh/20260220214732-on-20260319124803-2.403um.tifxyz/",
+    "old": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803.zarr/",
+    "native_mesh": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/mesh/20260220214732-on-20250821151531-9.366um.tifxyz/",
+    "native_render": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/"
+  },
+  "0": {
+    "sample": "PHerc0500P2",
+    "id": "20250825181859--1",
+    "label": "PHerc0500P2/segments/20250825181859--1/ink-labels/2.215um-volume-20250526151718/20260918/",
+    "volume": "20250526151718",
+    "source_mesh": "PHerc0500P2/segments/20250825181859--1/mesh/20250825181859-on-20250526151718-2.215um.tifxyz/",
+    "old": "PHerc0500P2/segments/20250825181859--1/surface-volumes/2.215um-0.4m-111keV-volume-20250526151718.zarr/",
+    "native_mesh": "PHerc0500P2/segments/20250825181859--1/mesh/20250825181859-on-20250820143440-9.362um.tifxyz/",
+    "native_render": "PHerc0500P2/segments/20250825181859--1/surface-volumes/9.362um-1.2m-113keV-volume-20250820143440.zarr/"
+  },
+  "w058": {
+    "sample": "PHerc1447",
+    "base": "https://huggingface.co/datasets/YoussefMoNader/ink-8um-pherc1447-surfaces/tree/7e4d918712a8d8642a6fdeee45b80217c1e98317/w058",
+    "files": [
+      "labels/mask.png",
+      "labels/inklabels.png",
+      "tifxyz/x.tif",
+      "tifxyz/y.tif",
+      "tifxyz/z.tif"
+    ]
+  },
+  "w060": {
+    "sample": "PHerc1447",
+    "base": "https://huggingface.co/datasets/YoussefMoNader/ink-8um-pherc1447-surfaces/tree/7e4d918712a8d8642a6fdeee45b80217c1e98317/w060",
+    "files": [
+      "labels/mask.png",
+      "labels/inklabels.png",
+      "tifxyz/x.tif",
+      "tifxyz/y.tif",
+      "tifxyz/z.tif"
+    ]
+  }
+}

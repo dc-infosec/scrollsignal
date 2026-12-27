@@ -1,0 +1,242 @@
+{
+  "PHerc0125": {
+    "credit": "Vesuvius Challenge open data (representations/umbilicus)",
+    "file": "lines/PHerc0125/PHerc0125_20250821151825_bucket_umbilicus.json",
+    "licence": "CC BY-NC 4.0 (Vesuvius Challenge open data terms)",
+    "points": 83,
+    "scan": "20250821151825",
+    "scroll": "PHerc0125",
+    "sha256": "51093ffdcb28f6bac606ba582994e1ce6978152ae9852235dd8cef0818407d36",
+    "source": "bucket",
+    "upstream": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/umbilicus/20250821151825-umbilicus-20260808111524.json",
+    "volume": "20250821151825-9.362um-1.2m-113keV-masked.zarr",
+    "z": [
+      2140.0,
+      20354.0
+    ]
+  },
+  "PHerc0139": {
+    "credit": "mapped by Chase Hendrick from lines/PHerc0139/PHerc0139_20260102150214_bucket_umbilicus.json with the open-data catalog's transform",
+    "file": "other-scans/PHerc0139/PHerc0139_20250728140407_bucket-mapped_umbilicus.json",
+    "licence": "CC BY-NC 4.0",
+    "points": 391,
+    "scan": "20250728140407",
+    "scroll": "PHerc0139",
+    "sha256": "cb0f0dafada88c40eda505a2560f164625af32336d91b656fded56157a725614",
+    "source": "bucket-mapped",
+    "upstream": "made here (umbilicus-lines-v2.6, carry.py)",
+    "volume": "20250728140407-9.362um-1.2m-113keV-masked.zarr",
+    "z": [
+      1440.43,
+      20434.94
+    ]
+  },
+  "PHerc0191": {
+    "credit": "Alexey Drobkov",
+    "file": "lines/PHerc0191/PHerc0191_20250821151635_drobkov_umbilicus.json",
+    "licence": "MIT",
+    "points": 207,
+    "scan": "20250821151635",
+    "scroll": "PHerc0191",
+    "sha256": "1fa00e25eedf3bd20d86b077afe91ec3edf184457cbf204700f5d06e1c832c25",
+    "source": "drobkov",
+    "upstream": "https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/blob/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc0191_umbilicus.json",
+    "volume": "20250821151635-9.362um-1.2m-113keV-masked.zarr",
+    "z": [
+      1968.0,
+      18840.0
+    ]
+  },
+  "PHerc0211": {
+    "credit": "Vesuvius Challenge open data (representations/umbilicus)",
+    "file": "lines/PHerc0211/PHerc0211_20250821151803_bucket_umbilicus.json",
+    "licence": "CC BY-NC 4.0 (Vesuvius Challenge open data terms)",
+    "points": 87,
+    "scan": "20250821151803",
+    "scroll": "PHerc0211",
+    "sha256": "b6da51b5e37a68aa3ac80c03a60d168480bf9a10a9bd48ec7126b25e2e3f6824",
+    "source": "bucket",
+    "upstream": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/representations/umbilicus/20250821151803-umbilicus-20260808112626.json",
+    "volume": "20250821151803-9.362um-1.2m-113keV-masked.zarr",
+    "z": [
+      1702.0,
+      18466.0
+    ]
+  },
+  "PHerc0257": {
+    "credit": "Alexey Drobkov",
+    "file": "lines/PHerc0257/PHerc0257_20250821151750_drobkov_umbilicus.json",
+    "licence": "MIT",
+    "points": 218,
+    "scan": "20250821151750",
+    "scroll": "PHerc0257",
+    "sha256": "a1e82c46d1f0089dd4573b6aa4aca432ef50c1d546447b881892f72d0dd03139",
+    "source": "drobkov",
+    "upstream": "https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/blob/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc0257_umbilicus.json",
+    "volume": "20250821151750-9.362um-1.2m-113keV-masked.zarr",
+    "z": [
+      1984.0,
+      18240.0
+    ]
+  },
+  "PHerc0268": {
+    "credit": "Alexey Drobkov",
+    "file": "lines/PHerc0268/PHerc0268_20251110183117_drobkov_umbilicus.json",
+    "licence": "MIT",
+    "points": 76,
+    "scan": "20251110183117",
+    "scroll": "PHerc0268",
+    "sha256": "2ed7018c9e99292630c983a8cfa6599696fcb73e4abd5ce884c738a205cea52f",
+    "source": "drobkov",
+    "upstream": "https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/blob/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc0268_umbilicus.json",
+    "volume": "20251110183117-8.640um-1.2m-116keV-masked.zarr",
+    "z": [
+      4992.0,
+      13568.0
+    ]
+  },
+  "PHerc0358": {
+    "credit": "Alexey Drobkov",
+    "file": "lines/PHerc0358/PHerc0358_20250821151737_drobkov_umbilicus.json",
+    "licence": "MIT",
+    "points": 76,
+    "scan": "20250821151737",
+    "scroll": "PHerc0358",
+    "sha256": "917843c5b6b818429a5768efd4d8e756209962254c2f6c75738ca73162a53c7e",
+    "source": "drobkov",
+    "upstream": "https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/blob/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc0358_umbilicus.json",
+    "volume": "20250821151737-9.362um-1.2m-113keV-masked.zarr",
+    "z": [
+      1216.0,
+      14064.0
+    ]
+  },
+  "PHerc0800": {
+    "credit": "Alexey Drobkov",
+    "file": "lines/PHerc0800/PHerc0800_20250521135224_drobkov_umbilicus.json",
+    "licence": "MIT",
+    "points": 151,
+    "scan": "20250521135224",
+    "scroll": "PHerc0800",
+    "sha256": "3d6c2bfa3b2f95346dc06b3696558c409a684016cf4a0201d5e0dffeeaa2abac",
+    "source": "drobkov",
+    "upstream": "https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/blob/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc0800_umbilicus.json",
+    "volume": "20250521135224-8.640um-1.2m-116keV-masked.zarr",
+    "z": [
+      1728.0,
+      23008.0
+    ]
+  },
+  "PHerc0813": {
+    "credit": "Alexey Drobkov",
+    "file": "lines/PHerc0813/PHerc0813_20250821151723_drobkov_umbilicus.json",
+    "licence": "MIT",
+    "points": 141,
+    "scan": "20250821151723",
+    "scroll": "PHerc0813",
+    "sha256": "bbabc25f3a55110cd1d14f9a858b6bf9e2fa8c86b195ae3ac68aad27b913eb3c",
+    "source": "drobkov",
+    "upstream": "https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/blob/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc0813_umbilicus.json",
+    "volume": "20250821151723-9.362um-1.2m-113keV-masked.zarr",
+    "z": [
+      1808.0,
+      16864.0
+    ]
+  },
+  "PHerc0826": {
+    "credit": "Vesuvius Challenge open data (representations/umbilicus)",
+    "file": "lines/PHerc0826/PHerc0826_20250821151701_bucket_umbilicus.json",
+    "licence": "CC BY-NC 4.0 (Vesuvius Challenge open data terms)",
+    "points": 49,
+    "scan": "20250821151701",
+    "scroll": "PHerc0826",
+    "sha256": "fc9c54cdc0ea7f0e0bcdbe4e1a94e4a9017e044e2fd7f371531f12c9e6b21fe1",
+    "source": "bucket",
+    "upstream": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/representations/umbilicus/20250821151701-umbilicus-20260808113303.json",
+    "volume": "20250821151701-9.362um-1.2m-113keV-masked.zarr",
+    "z": [
+      1941.0,
+      16262.0
+    ]
+  },
+  "PHerc0841": {
+    "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)",
+    "file": "lines/PHerc0841/PHerc0841_20250821151531_finder-v2_umbilicus.json",
+    "licence": "CC BY-NC 4.0",
+    "points": 250,
+    "scan": "20250821151531",
+    "scroll": "PHerc0841",
+    "sha256": "44f30ed5ebbb1fc367edf88b99013a89e5842e8f3d7ac999682c02a335e27fed",
+    "source": "finder-v2",
+    "upstream": "made here (umbilicus-lines-v2.7)",
+    "volume": "20250821151531-9.366um-1.2m-113keV-masked.zarr",
+    "z": [
+      1856.0,
+      18112.0
+    ]
+  },
+  "PHerc1203": {
+    "credit": "Alexey Drobkov",
+    "file": "lines/PHerc1203/PHerc1203_20250820131727_drobkov_umbilicus.json",
+    "licence": "MIT",
+    "points": 131,
+    "scan": "20250820131727",
+    "scroll": "PHerc1203",
+    "sha256": "9c6986ad583d53a57a81b3faf6bf17031fb9fb63361aee9665ed680d16208a5c",
+    "source": "drobkov",
+    "upstream": "https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/blob/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc1203_umbilicus.json",
+    "volume": "20250820131727-9.362um-1.2m-113keV-masked.zarr",
+    "z": [
+      1744.0,
+      18688.0
+    ]
+  },
+  "PHerc1218": {
+    "credit": "Alexey Drobkov",
+    "file": "lines/PHerc1218/PHerc1218_20250521120456_drobkov_umbilicus.json",
+    "licence": "MIT",
+    "points": 210,
+    "scan": "20250521120456",
+    "scroll": "PHerc1218",
+    "sha256": "4a375784575ae27bdd0c028d3b857f381c5b6481262a20fddfc807d881a59310",
+    "source": "drobkov",
+    "upstream": "https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/blob/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc1218_umbilicus.json",
+    "volume": "20250521120456-8.640um-1.2m-116keV-masked.zarr",
+    "z": [
+      1232.0,
+      22064.0
+    ]
+  },
+  "PHerc1447": {
+    "credit": "Alexey Drobkov",
+    "file": "lines/PHerc1447/PHerc1447_20250521151220_drobkov_umbilicus.json",
+    "licence": "MIT",
+    "points": 193,
+    "scan": "20250521151220",
+    "scroll": "PHerc1447",
+    "sha256": "399d17fbddcb8d1cbd7303daff3d478fd504d5a23041fd98bce94feec73ed4fc",
+    "source": "drobkov",
+    "upstream": "https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/blob/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc1447_umbilicus.json",
+    "volume": "20250521151220-8.640um-1.2m-116keV-masked.zarr",
+    "z": [
+      1656.0,
+      23064.0
+    ]
+  },
+  "PHerc1545": {
+    "credit": "Alexey Drobkov",
+    "file": "lines/PHerc1545/PHerc1545_20250821151648_drobkov_umbilicus.json",
+    "licence": "MIT",
+    "points": 214,
+    "scan": "20250821151648",
+    "scroll": "PHerc1545",
+    "sha256": "c7a6a929471fdf7c0f71a15f7f3518016994c007eacca7bad288e4e4bf36c189",
+    "source": "drobkov",
+    "upstream": "https://github.com/AlexeyDrobkovStrikesBack/herculaneum-umbilici/blob/de7642ac9b38266e95192489e22fb13b7e2d13b6/PHerc1545_umbilicus.json",
+    "volume": "20250821151648-9.362um-1.2m-113keV-masked.zarr",
+    "z": [
+      1584.0,
+      20600.0
+    ]
+  }
+}
